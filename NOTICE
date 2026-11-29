@@ -1,0 +1,11 @@
+Floxis iOS SDK
+Copyright 2026 Ad Tech Company OÜ (Floxis). All rights reserved.
+
+This package depends on Prebid Mobile iOS 3.4.0, licensed under Apache License 2.0:
+https://github.com/prebid/prebid-mobile-ios/blob/3.4.0/LICENSE
+
+FloxisSDKCommon bundles mraid.js and omsdk.js, unmodified copies from the
+Prebid Mobile iOS 3.4.0 tag (js/mraid.js and js/omsdk.js), Apache License 2.0.
+
+The Google Mobile Ads SDK, the AppLovin SDK and the Unity LevelPlay SDK are
+supplied by your app under their owners' own terms.
