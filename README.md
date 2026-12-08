@@ -2,7 +2,7 @@
 
 Floxis demand for iOS apps that mediate with AdMob, Google Ad Manager, AppLovin MAX or Unity LevelPlay.
 
-In Xcode, File > Add Package Dependencies, enter `https://github.com/floxis-tech/floxis-sdk-ios`, choose version `0.3.4` (Up to Next Major) and add the product for your mediation, and `FloxisSDKCore`, to your app target:
+In Xcode, File > Add Package Dependencies, enter `https://github.com/floxis-tech/floxis-sdk-ios`, choose version `0.4.0` (Up to Next Major) and add the product for your mediation, and `FloxisSDKCore`, to your app target:
 
 | Your mediation | Product | Your app also links |
 | --- | --- | --- |
