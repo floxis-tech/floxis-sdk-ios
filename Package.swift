@@ -1,5 +1,5 @@
 // swift-tools-version:5.9
-// Floxis iOS SDK 0.4.0. Guide: https://maven.floxis.tech/docs/ios/
+// Floxis iOS SDK 0.5.0. Guide: https://maven.floxis.tech/docs/ios/
 import PackageDescription
 
 let package = Package(
@@ -37,28 +37,28 @@ let package = Package(
         ),
         .binaryTarget(
             name: "FloxisSDKCore",
-            url: "https://maven.floxis.tech/ios/0.4.0/FloxisSDKCore.xcframework.zip",
-            checksum: "ab5673e7e884b03cd7c58677da146636e5e03a8a1ed5725571586e59fe9afcbf"
+            url: "https://maven.floxis.tech/ios/0.5.0/FloxisSDKCore.xcframework.zip",
+            checksum: "7b6a185a3e770e9614dc20439aef92bf02b0fda2fe14a990f4184072285292cb"
         ),
         .binaryTarget(
             name: "FloxisSDKCommon",
-            url: "https://maven.floxis.tech/ios/0.4.0/FloxisSDKCommon.xcframework.zip",
-            checksum: "f7fed99370a8446c57c81cd2f773fa93807bf7a0ba04d3bd84dd48bb8b711b51"
+            url: "https://maven.floxis.tech/ios/0.5.0/FloxisSDKCommon.xcframework.zip",
+            checksum: "fb5ea0e498907de2fa42922f44950cdf4222db0ac8e7fed982beda86e409a8dd"
         ),
         .binaryTarget(
             name: "FloxisSDK",
-            url: "https://maven.floxis.tech/ios/0.4.0/FloxisSDK.xcframework.zip",
-            checksum: "5495005fa8efa8c2858fd104ad731d2a3d456063a0e61c03438b8ccf9f692b31"
+            url: "https://maven.floxis.tech/ios/0.5.0/FloxisSDK.xcframework.zip",
+            checksum: "4b598cea190a29fd31a9f7bdf930c72b00b7256f3bae492d7d2599a117b96f3f"
         ),
         .binaryTarget(
             name: "FloxisSDKMAX",
-            url: "https://maven.floxis.tech/ios/0.4.0/FloxisSDKMAX.xcframework.zip",
-            checksum: "0776a4a9e94136624f4a705ed757721e34afff41d2dbb24ef7624550dc46d233"
+            url: "https://maven.floxis.tech/ios/0.5.0/FloxisSDKMAX.xcframework.zip",
+            checksum: "5ba4d8eacf9f13beaf77d904978a204d0a42a2365204bf9bf967538a97ff6c9d"
         ),
         .binaryTarget(
             name: "FloxisSDKLevelPlay",
-            url: "https://maven.floxis.tech/ios/0.4.0/FloxisSDKLevelPlay.xcframework.zip",
-            checksum: "99e792a4a33120896b79ea764e4a23d9531b4a39427f14dd6bbbd0f2ae79fc4c"
+            url: "https://maven.floxis.tech/ios/0.5.0/FloxisSDKLevelPlay.xcframework.zip",
+            checksum: "f5fbaf88109313408b4e8cbe3359a068ac8757532783ac07991e16a48826ad6f"
         ),
     ]
 )
